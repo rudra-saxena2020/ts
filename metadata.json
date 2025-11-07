@@ -1,0 +1,5 @@
+{
+  "name": "Task Submission Portal",
+  "description": "A portal for students to submit assignments or projects. Users can upload assignment information and view a list of all submissions.",
+  "requestFramePermissions": []
+}
